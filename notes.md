@@ -1,1 +1,1 @@
-First draft
+Ready to ship
